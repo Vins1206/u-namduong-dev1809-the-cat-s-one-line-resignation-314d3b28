@@ -1,6 +1,6 @@
 """The Cat's One-Line Resignation Letter — make.fun entry.
 
-Writes one formal resignation line (25 words) to /output/entry.txt.
+Writes one formal resignation line (exactly 25 words) to /output/entry.txt.
 Pure stdlib; no inputs, deterministic.
 """
 import os
